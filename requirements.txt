@@ -3,3 +3,5 @@ streamlit
 tensorflow==2.22.0
 numpy
 Pillow
+pandas
+openpyxl
